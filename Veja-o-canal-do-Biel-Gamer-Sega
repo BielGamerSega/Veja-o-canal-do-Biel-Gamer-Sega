@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biel Gamer Sega</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      padding: 20px;
+      background: #1a1a1a;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+      color: #ff0000;
+    }
+
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin: 30px 0;
+    }
+
+    .galeria a img {
+      width: 250px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.3);
+      transition: transform 0.3s;
+    }
+
+    .galeria a img:hover {
+      transform: scale(1.05);
+    }
+
+    .link-youtube {
+      display: inline-block;
+      margin: 20px;
+      padding: 15px 30px;
+      background: #ff0000;
+      color: #fff;
+      font-size: 1.2em;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .link-youtube:hover {
+      background: #cc0000;
+    }
+
+    footer {
+      background: #1a1a1a;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bem-vindo ao Site do Biel Gamer Sega</h1>
+  </header>
+
+  <section class="galeria">
+    <a href="https://www.youtube.com/watch?v=u-0k1a1KGVk&t=16s" target="_blank">
+      <img src="https://i.ytimg.com/vi/u-0k1a1KGVk/hqdefault.jpg" alt="Imagem 1">
+    </a>
+    <a href="https://www.youtube.com/watch?v=A3EhKKP__a0&t=1s" target="_blank">
+      <img src="https://i.ytimg.com/vi/A3EhKKP__a0/hqdefault.jpg" alt="Imagem 2">
+    </a>
+    <a href="https://www.youtube.com/watch?v=LCgUokS8kw0" target="_blank">
+      <img src="https://i.ytimg.com/vi/LCgUokS8kw0/hqdefault.jpg" alt="Imagem 3">
+    </a>
+  </section>
+
+  <a class="link-youtube" href="https://www.youtube.com/@BielGamerSega9078" target="_blank">
+    Acesse meu canal no YouTube
+  </a>
+
+  <footer>
+    <p>&copy; 2025 Biel Gamer Sega - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
